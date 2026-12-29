@@ -1,0 +1,7 @@
+move.c
+room.c
+acts.c
+talk.c
+story.c
+panel.c
+pass.c
