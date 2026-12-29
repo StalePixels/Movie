@@ -6,6 +6,16 @@ The detective game that Dusko Dimitrijevic wrote for Imagine in 1986, for the ZX
 
 New York in the thirties. Jack Marlow looks for a tape in a house full of gangsters. Two girls who look alike walk through it.
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Movie Enhancer](https://spun.nextbestnetwork.com/catalogue/cvo8j7). On a Next with SPUN:
+
+```
+.spun get cvo8j7
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/cvo8j7/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/movie](https://www.stalepixels.com/dev/spooge/movie/).
+
 ## What you need
 
 - A ZX Spectrum Next, with 1 MB or 2 MB.
